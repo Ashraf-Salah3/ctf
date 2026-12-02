@@ -1,5 +1,5 @@
 import axios from "axios";
-export const DEV_BASE_URL = "https://ctfchallenge.runasp.net";
+export const DEV_BASE_URL = "http://ctf.somee.com";
 
 const instance = axios.create({
   baseURL: DEV_BASE_URL + "/api/",
